@@ -25,7 +25,6 @@
 - 🎓 Estudiante en **Cibertec**, formándome como desarrollador web, tanto en frontend como en backend.
 - ☕ Profundizando en **Java** y aprendiendo **Python** con cursos por mi cuenta.
 - 🌐 He desarrollado servicios web con **C# / .NET** y **SQL Server**, e interfaces con **HTML, CSS, JavaScript** y **React**.
-- 🎯 Busco mi primera oportunidad (prácticas o puesto junior) para aportar en un equipo y seguir creciendo.
 - 😄 Dato curioso: buscando el punto y coma que falta desde 2024.
 
 ## 🛠️ Tecnologías

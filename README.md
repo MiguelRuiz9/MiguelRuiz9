@@ -45,7 +45,7 @@
 
 | Proyecto | Descripción | Tecnologías | Enlaces |
 |----------|-------------|-------------|---------|
-| **Inventario de Autopartes** | Sistema de gestión de inventario de autopartes basado en servicios web, desarrollado en el curso *Desarrollo de Servicios Web I*. | C# · .NET · SQL Server | [Código](#) |
+| **Inventario de Autopartes** | Sistema de gestión de inventario de autopartes basado en servicios web, desarrollado en el curso *Desarrollo de Servicios Web I*. | C# · .NET · SQL Server | [Código](https://github.com/MiguelRuiz9/InventarioAutopartes) |
 | **Mi Portafolio** | Sitio web personal con mis proyectos, habilidades y CV descargable. | HTML · CSS · JavaScript | [Código](https://github.com/MiguelRuiz9/MiPortafolio) |
 
 > 🔧 Más proyectos en camino.

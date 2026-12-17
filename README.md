@@ -49,7 +49,7 @@ Estoy construyendo **[cajero-java](https://github.com/MiguelRuiz9/cajero-java)**
 | Área | Herramientas |
 |------|--------------|
 | **Backend** | Java · C# / .NET (servicios web) · JSP |
-| **Frontend** | HTML · CSS · JavaScript · React |
+| **Frontend** | HTML · CSS · JavaScript · React (básico) |
 | **Aprendiendo** | Spring Boot · Python |
 | **Bases de datos** | SQL Server · MySQL |
 | **Herramientas** | Git · GitHub · IntelliJ IDEA · Maven · Visual Studio · VS Code · SQL Server Management Studio |

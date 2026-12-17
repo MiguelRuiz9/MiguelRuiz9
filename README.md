@@ -1,5 +1,5 @@
 <h1 align="center">¡Hola! Soy Miguel Ruiz 👋</h1>
-<h3 align="center">Desarrollador Web Jr · Lima, Perú 🇵🇪</h3>
+<h3 align="center">Desarrollador Jr · Backend con Java en formación · Lima, Perú 🇵🇪</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/miguel-angel-ruiz-moncada-605a613a1">
@@ -22,29 +22,43 @@
 
 ## 🧑‍💻 Sobre mí
 
-- 🎓 Estudiante en **Cibertec**, formándome como desarrollador web, tanto en frontend como en backend.
-- ☕ Profundizando en **Java** y aprendiendo **Python** con cursos por mi cuenta.
+- 🎓 Estudiante de **Computación e Informática en Cibertec**, formándome en desarrollo frontend y backend.
+- 🏦 Mi objetivo: trabajar como **desarrollador backend en el sector financiero y bancario**.
+- ☕ Por eso me estoy especializando en **Java**, con la meta de construir APIs con **Spring Boot**.
 - 🌐 He desarrollado servicios web con **C# / .NET** y **SQL Server**, e interfaces con **HTML, CSS, JavaScript** y **React**.
+- 🐍 También aprendo **Python** por mi cuenta.
 - 😄 Dato curioso: buscando el punto y coma que falta desde 2024.
+
+## 🎯 En qué estoy trabajando
+
+Estoy construyendo **[cajero-java](https://github.com/MiguelRuiz9/cajero-java)**: un cajero automático que empieza en consola y evoluciona versión a versión hasta convertirse en una **API bancaria con Spring Boot**.
+
+- [x] **v1:** Cajero en consola con menú (depósitos, retiros con validación de fondos y consulta de saldo)
+- [ ] **v2:** Operaciones separadas en métodos
+- [ ] **v3:** Clase `Cuenta` con programación orientada a objetos
+- [ ] **v4:** Varias cuentas y transferencias
+- [ ] **v5:** Manejo de errores con excepciones propias
+- [ ] **v6:** API REST con Spring Boot
 
 ## 🛠️ Tecnologías
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,java,cs,dotnet,python,mysql,git,github,vscode,visualstudio&theme=dark" alt="Tecnologías" />
+  <img src="https://skillicons.dev/icons?i=java,maven,idea,cs,dotnet,html,css,js,react,python,mysql,git,github,vscode,visualstudio&theme=dark" alt="Tecnologías" />
 </p>
 
 | Área | Herramientas |
 |------|--------------|
+| **Backend** | Java · C# / .NET (servicios web) · JSP |
 | **Frontend** | HTML · CSS · JavaScript · React |
-| **Backend** | C# / .NET (servicios web) · Java · JSP |
-| **Aprendiendo** | Python |
+| **Aprendiendo** | Spring Boot · Python |
 | **Bases de datos** | SQL Server · MySQL |
-| **Herramientas** | Git · GitHub · Visual Studio · VS Code · SQL Server Management Studio |
+| **Herramientas** | Git · GitHub · IntelliJ IDEA · Maven · Visual Studio · VS Code · SQL Server Management Studio |
 
 ## 🚀 Proyectos
 
 | Proyecto | Descripción | Tecnologías | Enlaces |
 |----------|-------------|-------------|---------|
+| **Cajero Java** 🆕 | Cajero automático en consola con depósitos, retiros y consulta de saldo. Proyecto evolutivo hacia una API bancaria con Spring Boot. | Java 21 · Maven | [Código](https://github.com/MiguelRuiz9/cajero-java) |
 | **Inventario de Autopartes** | Sistema de gestión de inventario de autopartes basado en servicios web, desarrollado en el curso *Desarrollo de Servicios Web I*. | C# · .NET · SQL Server | [Código](https://github.com/MiguelRuiz9/InventarioAutopartes) |
 | **Mi Portafolio** | Sitio web personal con mis proyectos, habilidades y CV descargable. | HTML · CSS · JavaScript | [Código](https://github.com/MiguelRuiz9/MiPortafolio) |
 

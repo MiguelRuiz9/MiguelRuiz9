@@ -60,6 +60,7 @@ Estoy construyendo **[cajero-java](https://github.com/MiguelRuiz9/cajero-java)**
 |----------|-------------|-------------|---------|
 | **Cajero Java** 🆕 | Cajero automático en consola con depósitos, retiros y consulta de saldo. Proyecto evolutivo hacia una API bancaria con Spring Boot. | Java 21 · Maven | [Código](https://github.com/MiguelRuiz9/cajero-java) |
 | **Inventario de Autopartes** | Sistema de gestión de inventario de autopartes basado en servicios web, desarrollado en el curso *Desarrollo de Servicios Web I*. | C# · .NET · SQL Server | [Código](https://github.com/MiguelRuiz9/InventarioAutopartes) |
+<!-- | **Mi Portafolio** | Sitio web personal con mis proyectos, habilidades y CV descargable. | HTML · CSS · JavaScript | [Código](https://github.com/MiguelRuiz9/MiPortafolio) | -->
 
 > 🔧 Más proyectos en camino.
 

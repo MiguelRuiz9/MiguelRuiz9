@@ -34,7 +34,7 @@
 Estoy construyendo **[cajero-java](https://github.com/MiguelRuiz9/cajero-java)**: un cajero automático que empieza en consola y evoluciona versión a versión hasta convertirse en una **API bancaria con Spring Boot**.
 
 - [x] **v1:** Cajero en consola con menú (depósitos, retiros con validación de fondos y consulta de saldo)
-- [ ] **v2:** Operaciones separadas en métodos
+- [x] **v2:** Operaciones separadas en métodos
 - [ ] **v3:** Clase `Cuenta` con programación orientada a objetos
 - [ ] **v4:** Varias cuentas y transferencias
 - [ ] **v5:** Manejo de errores con excepciones propias
